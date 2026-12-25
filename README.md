@@ -52,4 +52,4 @@ Every bank uses a different PDF layout (SBI, HDFC, ICICI, Axis, international ba
 **Hire me:** [Fiverr – @sivakumar_data](https://www.fiverr.com/sivakumar_data)
 
 ---
-👤 **Sivakumar S**: Data Engineer with 10+ years in banking data (Lakshmi Vilas Bank, DBS)
+👤 **Sivakumar S**: Data Engineer with 8 years in banking (Lakshmi Vilas Bank, DBS)
