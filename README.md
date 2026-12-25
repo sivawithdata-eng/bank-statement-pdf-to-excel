@@ -2,6 +2,8 @@
 
 Convert bank statement PDFs into clean, formatted Excel files in seconds. No more manual copy-paste.
 
+![Before and after: a sample bank statement PDF converted to a clean Excel file](sample_output/before-after-bank-pdf-to-excel.png)
+
 ## ❗ The Problem
 Accountants, CA firms and small businesses get bank statements as PDFs. Copying hundreds of transactions into Excel by hand is slow and full of errors.
 
